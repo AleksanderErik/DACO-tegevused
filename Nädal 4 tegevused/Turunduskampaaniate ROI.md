@@ -309,3 +309,123 @@
 | tiktok                     | 2023-03 | 3331.25   | 18             | 4828.36           | -31           |
 | tiktok                     | 2023-02 | 4828.36   | 17             | 5822.25           | -17           |
 | tiktok                     | 2023-01 | 5822.25   | 17             | null              | null          |
+
+
+-- Paring 4 (Lisaparing): Turunduskanalite ja linnade ristanalyys
+-- Naitab kanalite tulemuslikkust linnade kaupa ning linna-sisese kaibe osakaalu %
+
+
+| linn             | turunduskanal               | unikaalseid_kliente | tehinguid_kokku | kogukaive | keskmine_tellimus_aov | osakaal_linna_kaibest_pct |
+| ---------------- | --------------------------- | ------------------- | --------------- | --------- | --------------------- | ------------------------- |
+| Haapsalu         | google_ads                  | 11                  | 44              | 15364.36  | 349                   | 21                        |
+| Haapsalu         | google_organic              | 16                  | 48              | 14329.49  | 299                   | 19                        |
+| Haapsalu         | direct                      | 14                  | 47              | 14308.97  | 304                   | 19                        |
+| Haapsalu         | facebook_ads                | 8                   | 36              | 12056.97  | 335                   | 16                        |
+| Haapsalu         | tiktok                      | 7                   | 19              | 6064.81   | 319                   | 8                         |
+| Haapsalu         | instagram                   | 5                   | 18              | 4916.19   | 273                   | 7                         |
+| Haapsalu         | email                       | 9                   | 32              | 4640.83   | 145                   | 6                         |
+| Haapsalu         | facebook                    | 1                   | 3               | 1110.80   | 370                   | 2                         |
+| Haapsalu         | Otsemyyk / Ilma veebilogita | 2                   | 5               | 700.41    | 140                   | 1                         |
+| Jõhvi            | google_organic              | 27                  | 97              | 28535.46  | 294                   | 37                        |
+| Jõhvi            | tiktok                      | 2                   | 74              | 19642.56  | 265                   | 25                        |
+| Jõhvi            | direct                      | 15                  | 50              | 9918.00   | 198                   | 13                        |
+| Jõhvi            | email                       | 7                   | 22              | 6909.76   | 314                   | 9                         |
+| Jõhvi            | facebook_ads                | 8                   | 21              | 5673.22   | 270                   | 7                         |
+| Jõhvi            | google_ads                  | 5                   | 12              | 3202.20   | 267                   | 4                         |
+| Jõhvi            | instagram                   | 5                   | 8               | 2021.25   | 253                   | 3                         |
+| Jõhvi            | Otsemyyk / Ilma veebilogita | 2                   | 6               | 1698.70   | 283                   | 2                         |
+| Kuressaare       | google_organic              | 17                  | 59              | 20230.37  | 343                   | 26                        |
+| Kuressaare       | direct                      | 16                  | 56              | 14011.23  | 250                   | 18                        |
+| Kuressaare       | facebook_ads                | 16                  | 48              | 13573.24  | 283                   | 18                        |
+| Kuressaare       | Otsemyyk / Ilma veebilogita | 5                   | 22              | 7542.42   | 343                   | 10                        |
+| Kuressaare       | email                       | 7                   | 20              | 5505.35   | 275                   | 7                         |
+| Kuressaare       | tiktok                      | 6                   | 16              | 5259.58   | 329                   | 7                         |
+| Kuressaare       | instagram                   | 6                   | 17              | 3950.44   | 232                   | 5                         |
+| Kuressaare       | google_ads                  | 5                   | 12              | 3937.36   | 328                   | 5                         |
+| Kuressaare       | instagram_ads               | 2                   | 6               | 2499.62   | 417                   | 3                         |
+| Maaramata / Veeb | Otsemyyk / Ilma veebilogita | 0                   | 988             | 286446.20 | 290                   | 100                       |
+| Narva            | google_organic              | 36                  | 120             | 32813.32  | 273                   | 27                        |
+| Narva            | direct                      | 26                  | 86              | 26427.62  | 307                   | 22                        |
+| Narva            | facebook_ads                | 24                  | 62              | 19886.97  | 321                   | 16                        |
+| Narva            | email                       | 17                  | 45              | 12315.72  | 274                   | 10                        |
+| Narva            | instagram                   | 18                  | 45              | 11626.62  | 258                   | 10                        |
+| Narva            | google_ads                  | 10                  | 28              | 6453.11   | 230                   | 5                         |
+| Narva            | tiktok                      | 7                   | 19              | 6006.15   | 316                   | 5                         |
+| Narva            | Otsemyyk / Ilma veebilogita | 6                   | 27              | 5297.33   | 196                   | 4                         |
+| Narva            | instagram_ads               | 1                   | 6               | 1399.30   | 233                   | 1                         |
+| Paide            | direct                      | 11                  | 43              | 15896.40  | 370                   | 30                        |
+| Paide            | google_organic              | 14                  | 41              | 12084.74  | 295                   | 23                        |
+| Paide            | facebook_ads                | 7                   | 26              | 8505.01   | 327                   | 16                        |
+| Paide            | google_ads                  | 7                   | 18              | 6457.68   | 359                   | 12                        |
+| Paide            | email                       | 10                  | 25              | 6229.66   | 249                   | 12                        |
+| Paide            | Otsemyyk / Ilma veebilogita | 1                   | 4               | 1374.10   | 344                   | 3                         |
+| Paide            | instagram                   | 2                   | 6               | 1212.34   | 202                   | 2                         |
+| Paide            | tiktok                      | 2                   | 5               | 1159.39   | 232                   | 2                         |
+| Paide            | facebook                    | 1                   | 1               | 229.55    | 230                   | 0                         |
+| Pärnu            | google_organic              | 77                  | 292             | 86855.21  | 297                   | 23                        |
+| Pärnu            | instagram                   | 33                  | 253             | 81227.86  | 321                   | 22                        |
+| Pärnu            | facebook_ads                | 50                  | 214             | 67388.47  | 315                   | 18                        |
+| Pärnu            | direct                      | 42                  | 139             | 36251.39  | 261                   | 10                        |
+| Pärnu            | google_ads                  | 23                  | 110             | 35753.86  | 325                   | 10                        |
+| Pärnu            | Otsemyyk / Ilma veebilogita | 7                   | 79              | 23930.98  | 303                   | 6                         |
+| Pärnu            | tiktok                      | 14                  | 57              | 18520.85  | 325                   | 5                         |
+| Pärnu            | email                       | 21                  | 56              | 13906.19  | 248                   | 4                         |
+| Pärnu            | facebook                    | 7                   | 26              | 7949.62   | 306                   | 2                         |
+| Pärnu            | instagram_ads               | 2                   | 5               | 2221.43   | 444                   | 1                         |
+| Rakvere          | facebook_ads                | 18                  | 115             | 31450.41  | 273                   | 34                        |
+| Rakvere          | google_organic              | 21                  | 73              | 19224.16  | 263                   | 21                        |
+| Rakvere          | direct                      | 18                  | 58              | 15087.89  | 260                   | 16                        |
+| Rakvere          | google_ads                  | 12                  | 36              | 12160.48  | 338                   | 13                        |
+| Rakvere          | email                       | 11                  | 35              | 10178.39  | 291                   | 11                        |
+| Rakvere          | tiktok                      | 5                   | 14              | 4058.79   | 290                   | 4                         |
+| Rakvere          | instagram                   | 3                   | 5               | 991.14    | 198                   | 1                         |
+| Rakvere          | Otsemyyk / Ilma veebilogita | 1                   | 1               | 198.29    | 198                   | 0                         |
+| Rakvere          | facebook                    | 1                   | 1               | 29.48     | 29                    | 0                         |
+| Tallinn          | google_organic              | 274                 | 978             | 276642.84 | 283                   | 27                        |
+| Tallinn          | direct                      | 197                 | 651             | 177458.78 | 273                   | 18                        |
+| Tallinn          | facebook_ads                | 125                 | 512             | 146107.35 | 285                   | 15                        |
+| Tallinn          | email                       | 112                 | 440             | 125414.19 | 285                   | 12                        |
+| Tallinn          | instagram                   | 116                 | 372             | 105477.73 | 284                   | 10                        |
+| Tallinn          | google_ads                  | 92                  | 289             | 80194.41  | 277                   | 8                         |
+| Tallinn          | tiktok                      | 37                  | 190             | 51730.39  | 272                   | 5                         |
+| Tallinn          | Otsemyyk / Ilma veebilogita | 40                  | 132             | 34043.95  | 258                   | 3                         |
+| Tallinn          | facebook                    | 10                  | 26              | 6089.31   | 234                   | 1                         |
+| Tallinn          | instagram_ads               | 4                   | 11              | 3093.93   | 281                   | 0                         |
+| Tartu            | google_organic              | 136                 | 487             | 147351.40 | 303                   | 28                        |
+| Tartu            | instagram                   | 61                  | 258             | 84492.20  | 327                   | 16                        |
+| Tartu            | direct                      | 94                  | 259             | 74806.14  | 289                   | 14                        |
+| Tartu            | facebook_ads                | 81                  | 268             | 74786.93  | 279                   | 14                        |
+| Tartu            | email                       | 58                  | 201             | 59403.45  | 296                   | 11                        |
+| Tartu            | google_ads                  | 50                  | 136             | 38227.82  | 281                   | 7                         |
+| Tartu            | tiktok                      | 24                  | 82              | 23394.38  | 285                   | 4                         |
+| Tartu            | Otsemyyk / Ilma veebilogita | 16                  | 50              | 15474.66  | 309                   | 3                         |
+| Tartu            | facebook                    | 3                   | 17              | 3939.90   | 232                   | 1                         |
+| Tartu            | instagram_ads               | 2                   | 6               | 1409.76   | 235                   | 0                         |
+| Valga            | google_organic              | 21                  | 63              | 19612.35  | 311                   | 33                        |
+| Valga            | direct                      | 13                  | 38              | 9613.66   | 253                   | 16                        |
+| Valga            | email                       | 11                  | 37              | 9229.17   | 249                   | 16                        |
+| Valga            | instagram                   | 8                   | 25              | 8494.10   | 340                   | 14                        |
+| Valga            | google_ads                  | 8                   | 25              | 5804.70   | 232                   | 10                        |
+| Valga            | facebook_ads                | 5                   | 19              | 4465.42   | 235                   | 8                         |
+| Valga            | Otsemyyk / Ilma veebilogita | 2                   | 7               | 1959.41   | 280                   | 3                         |
+| Valga            | instagram_ads               | 1                   | 2               | 351.95    | 176                   | 1                         |
+| Viljandi         | email                       | 9                   | 95              | 28225.33  | 297                   | 28                        |
+| Viljandi         | google_organic              | 24                  | 77              | 22433.92  | 291                   | 22                        |
+| Viljandi         | facebook_ads                | 19                  | 55              | 12662.00  | 230                   | 12                        |
+| Viljandi         | direct                      | 14                  | 40              | 12594.06  | 315                   | 12                        |
+| Viljandi         | instagram                   | 9                   | 28              | 9562.26   | 342                   | 9                         |
+| Viljandi         | google_ads                  | 10                  | 33              | 8534.01   | 259                   | 8                         |
+| Viljandi         | tiktok                      | 6                   | 24              | 7253.10   | 302                   | 7                         |
+| Viljandi         | Otsemyyk / Ilma veebilogita | 3                   | 7               | 1050.26   | 150                   | 1                         |
+| Võru             | google_organic              | 14                  | 52              | 14365.25  | 276                   | 24                        |
+| Võru             | direct                      | 12                  | 40              | 11439.67  | 286                   | 19                        |
+| Võru             | facebook_ads                | 12                  | 37              | 11307.81  | 306                   | 19                        |
+| Võru             | instagram                   | 10                  | 28              | 8333.11   | 298                   | 14                        |
+| Võru             | google_ads                  | 5                   | 22              | 6568.59   | 299                   | 11                        |
+| Võru             | email                       | 6                   | 22              | 4382.12   | 199                   | 7                         |
+| Võru             | Otsemyyk / Ilma veebilogita | 5                   | 10              | 3410.48   | 341                   | 6                         |
+| Võru             | tiktok                      | 2                   | 5               | 1176.04   | 235                   | 2                         |
+
+
+
+
