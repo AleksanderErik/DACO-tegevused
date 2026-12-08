@@ -27,3 +27,108 @@ group by
   p.category
 order by toote_kaive desc
 limit 10;
+
+-- B: Tootekategooriate kaibejagunevus ja osakaal(%)
+
+select
+  p.category as kategooria,
+  count(s.sale_id) as tehinguid_kokku,
+  sum(s.total_price) as kategooria_kaive,
+  round(
+    100 * sum(s.total_price) / sum(sum(s.total_price)) over(), 1
+  ) as osakaal_pct
+from sales s
+left join products p
+  on s.product_id = p.product_id
+group by p.category
+order by kategooria_kaive desc;
+
+-- 3. Kysimus: Kust tulevad meie kliendid? (Esindused vs veebipood)
+
+select
+  coalesce(
+    s.store_location, 'Online / Veebipood'
+  ) as myygikeskus,
+  count(distinct s.customer_id) as unikaalseid_kliente,
+  count(s.sale_id) as tehingute_arv,
+  sum(s.total_price) as uksuse_kaive,
+  round(
+    avg(s.total_price),
+    2
+  ) as keskmine_tellimus_aov
+from sales s
+group by coalesce(s.store_location, 'Online / Veebipood')
+order by uksuse_kaive desc;
+
+
+-- 4. Kysimus: Kas turundus tootab? (Turunduskanalite ROI & Myyk kliendi kohta)
+
+with puhastatud_web_logs as(
+-- O.samm: Kirjapiltide ühtlustamine ja puhtad kanalite nimed
+  select
+    customer_id,
+    log_id,
+    case
+      when lower(trim(source)) in (
+        'google', 'google_ads'
+      ) then 'google_ads'
+      when lower(trim(source)) in(
+        'google organic', 'google_organic'
+      ) then 'google_organic'
+      when lower(trim(source)) in(
+        'fb', 'facebook'
+      ) then 'facebook'
+      when lower(trim(source)) in(
+        'facebook ads', 'facebook_ads', 'fb_ads'
+      ) then 'facebook_ads'
+      when lower(trim(source)) in(
+        'ig', 'instagram'
+      ) then 'instagram'
+      when lower(trim(source)) in(
+        'instagram_ads', 'ig_ads'
+      ) then 'instagram_ads'
+      when lower(trim(source)) = 'email_campaign' then 'email'
+      else lower(trim(source))
+    end as turunduskanal
+  from web_logs
+  where customer_id is not null
+  and source is not null
+),
+kliendi_esimene_kanal as(
+  select
+    customer_id,
+    turunduskanal,
+    row_number() over(
+      partition by customer_id
+      order by log_id asc
+    ) as rn
+  from puhastatud_web_logs
+),
+esmane_kanal as(
+  select
+    customer_id,
+    turunduskanal
+  from kliendi_esimene_kanal
+  where rn = 1
+),
+kliendi_myygid as(
+  select
+    customer_id,
+    sum(total_price) as kliendi_kaive,
+    count(sale_id) as kliendi_tehingud
+  from sales
+  group by customer_id
+)
+select
+  coalesce(k.turunduskanal, 'Otsemyyk / Ilma veebilogita') as turunduskanal,
+  count(distinct m.customer_id) as unikaalseid_kliente,
+  sum(m.kliendi_tehingud) as tehinguid_kokku,
+  sum(m.kliendi_kaive) as kanali_kaive,
+  round(
+    sum(m.kliendi_kaive) / nullif(count(distinct m.customer_id), 0)
+  ) as myyk_per_klient
+from kliendi_myygid m
+left join esmane_kanal k
+  on m.customer_id = k.customer_id
+group by coalesce(k.turunduskanal, 'Otsemyyk / Ilma veebilogita')
+order by kanali_kaive desc;
