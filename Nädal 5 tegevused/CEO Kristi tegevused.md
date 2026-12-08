@@ -54,3 +54,11 @@
 | Õhuline linane jakk                        | 63           | 19393.29    |
 
 -- B: Tootekategooriate käibejagunevus ja osakaal (%)
+
+| kategooria    | tehinguid_kokku | kategooria_kaive | osakaal_pct |
+| ------------- | --------------- | ---------------- | ----------- |
+| jalanõusid    | 2031            | 774034.75        | 26.6        |
+| meeste_riided | 2266            | 749798.72        | 25.8        |
+| naiste_riided | 2022            | 686464.24        | 23.6        |
+| aksessuaarid  | 1772            | 393035.82        | 13.5        |
+| laste_riided  | 2027            | 305844.45        | 10.5        |
