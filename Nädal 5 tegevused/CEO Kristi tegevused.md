@@ -62,3 +62,12 @@
 | naiste_riided | 2022            | 686464.24        | 23.6        |
 | aksessuaarid  | 1772            | 393035.82        | 13.5        |
 | laste_riided  | 2027            | 305844.45        | 10.5        |
+
+-- 3. Kysimus: Kust tulevad meie kliendid? (Esindused vs veebipood)
+
+| myygikeskus        | unikaalseid_kliente | tehingute_arv | uksuse_kaive | keskmine_tellimus_aov |
+| ------------------ | ------------------- | ------------- | ------------ | --------------------- |
+| Tallinn            | 1789                | 3801          | 1092083.15   | 287.31                |
+| Online / Veebipood | 1706                | 3462          | 1006747.68   | 290.80                |
+| Tartu              | 1119                | 1797          | 521603.11    | 290.26                |
+| Pärnu              | 746                 | 1058          | 288744.04    | 272.91                |
