@@ -71,3 +71,18 @@
 | Online / Veebipood | 1706                | 3462          | 1006747.68   | 290.80                |
 | Tartu              | 1119                | 1797          | 521603.11    | 290.26                |
 | Pärnu              | 746                 | 1058          | 288744.04    | 272.91                |
+
+-- 4. Kysimus: Kas turundus tootab? (Turunduskanalite ROI & Myyk kliendi kohta)
+
+| turunduskanal               | unikaalseid_kliente | tehinguid_kokku | kanali_kaive | myyk_per_klient |
+| --------------------------- | ------------------- | --------------- | ------------ | --------------- |
+| google_organic              | 677                 | 2387            | 694478.51    | 1026            |
+| direct                      | 472                 | 1507            | 417813.81    | 885             |
+| facebook_ads                | 373                 | 1413            | 407863.80    | 1093            |
+| Otsemyyk / Ilma veebilogita | 90                  | 1338            | 383127.19    | 4257            |
+| instagram                   | 276                 | 1063            | 322305.24    | 1168            |
+| email                       | 278                 | 1030            | 286340.16    | 1030            |
+| google_ads                  | 238                 | 765             | 222658.58    | 936             |
+| tiktok                      | 112                 | 505             | 144266.04    | 1288            |
+| facebook                    | 23                  | 74              | 19348.66     | 841             |
+| instagram_ads               | 12                  | 36              | 10975.99     | 915             |
