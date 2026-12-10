@@ -14,7 +14,7 @@ order by kuu asc;
 
 -- 2. Kysimus
 -- A: Mis tooted myyvad? (Top10 toodet kaibe jargi)
-
+create or replace view v_ceo_tooted_top10 as
 select
   p.product_name,
   sum(s.quantity) as myydud_kogus,
@@ -29,7 +29,7 @@ order by toote_kaive desc
 limit 10;
 
 -- B: Tootekategooriate kaibejagunevus ja osakaal(%)
-
+create or replace view v_ceo_kaibe_jagunemine as
 select
   p.category as kategooria,
   count(s.sale_id) as tehinguid_kokku,
@@ -44,7 +44,7 @@ group by p.category
 order by kategooria_kaive desc;
 
 -- 3. Kysimus: Kust tulevad meie kliendid? (Esindused vs veebipood)
-
+create or replace view v_ceo_kliendi_paritolud as
 select
   coalesce(
     s.store_location, 'Online / Veebipood'
@@ -62,7 +62,7 @@ order by uksuse_kaive desc;
 
 
 -- 4. Kysimus: Kas turundus tootab? (Turunduskanalite ROI & Myyk kliendi kohta)
-
+create or replace view v_ceo_turunduskanaliteROI as
 with puhastatud_web_logs as(
 -- O.samm: Kirjapiltide ühtlustamine ja puhtad kanalite nimed
   select
@@ -132,3 +132,28 @@ left join esmane_kanal k
   on m.customer_id = k.customer_id
 group by coalesce(k.turunduskanal, 'Otsemyyk / Ilma veebilogita')
 order by kanali_kaive desc;
+
+--5.paring: Kokkuvotlikud KPId
+
+create or replace view v_kristi_kpi as
+select
+  sum(total_price) as kogukaive,
+  count(distinct customer_id) as unikaalseid_kliente,
+  count(sale_id) as tehinguid_kokku,
+  round(
+    sum(total_price) / count(sale_id),
+    0 
+  ) as keskmine_tellimus_aov,
+  round(
+    sum(
+      case when store_location is null or lower(store_location) like 'online' then total_price else 0 end
+    ) / sum(total_price) * 100,
+    1
+  ) as epoe_osakaal_pct
+from sales;
+
+select
+  channel,
+  count(*)
+from sales
+group by channel;
