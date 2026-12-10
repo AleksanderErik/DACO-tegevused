@@ -86,3 +86,11 @@
 | tiktok                      | 112                 | 505             | 144266.04    | 1288            |
 | facebook                    | 23                  | 74              | 19348.66     | 841             |
 | instagram_ads               | 12                  | 36              | 10975.99     | 915             |
+
+--5.Kysimus: Kokkuvotlikud KPId
+
+| kogukaive  | unikaalseid_kliente | tehinguid_kokku | keskmine_tellimus_aov | epoe_osakaal_pct |
+| ---------- | ------------------- | --------------- | --------------------- | ---------------- |
+| 2909177.98 | 2551                | 10118           | 288                   | 34.6             |
+
+
