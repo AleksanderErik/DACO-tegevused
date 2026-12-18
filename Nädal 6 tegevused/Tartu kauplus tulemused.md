@@ -28,8 +28,6 @@
 | 2024-12 | 33046.60    | 108                 |
 | 2025-01 | 16863.11    | 57                  |
 | 2025-02 | 14150.59    | 52                  |
-| 2025-12 | 656.14      | 3                   |
-| 2026-06 | 572.05      | 3                   |
 
 -- 2.paring - Tartu top5 tooted
 
@@ -45,20 +43,21 @@
 
 | tallinna_keskmine_kuukaive |
 | -------------------------- |
-| 34128                      |
+| 41899                      |
 
 -- 4.paring - Tartu KPId (kogukaive, tehingute arv, AOV, kliendid)
 
 | kogukaive | tehingute_arv | keskmine_ostukorv_aov | unikaalseid_kliente |
 | --------- | ------------- | --------------------- | ------------------- |
-| 521603    | 1797          | 290                   | 1119                |
+| 520375    | 1791          | 291                   | 1119                |
 
 
 -- 5. paring - Kliendisegmentide jaotus Tartus
 
-| segment                | klientide_arv | tehingute_arv | kaive  |
-| ---------------------- | ------------- | ------------- | ------ |
-| Maaramata / Tavaklient | 446           | 804           | 242991 |
-| silver                 | 246           | 376           | 113737 |
-| gold                   | 230           | 355           | 92475  |
-| bronze                 | 197           | 262           | 72400  |
+| segment                         | klientide_arv | tehingute_arv | kaive  |
+| ------------------------------- | ------------- | ------------- | ------ |
+| Registreeritud (määramata tase) | 446           | 619           | 185530 |
+| silver                          | 246           | 375           | 113457 |
+| gold                            | 230           | 355           | 92475  |
+| bronze                          | 197           | 260           | 72225  |
+| Külalisost                      | 182           | 182           | 56688  |
